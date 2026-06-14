@@ -1,0 +1,51 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: rgb(208, 153, 153);
+}
+
+nav{
+    margin-bottom: 20px;
+}
+
+nav a{
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.left{
+    width: 45%;
+    float: left;
+}
+
+.right{
+    width: 45%;
+    float: right;
+}
+
+.clear{
+    clear: both;
+}
+.team{
+    width: 40%;
+    float: left;
+    margin: 10px;
+    border: 1px dashed yellow;
+    text-align: center;
+    background-color: rgb(100, 9, 9);
+}
+
+.team img{
+    width: 60%;
+    height: auto
+}
+
+fieldset{
+    padding: 10px;
+    margin-top: 10px;
+}
+
+
+h1{
+    text-align: center;
+}
